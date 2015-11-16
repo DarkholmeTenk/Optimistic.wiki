@@ -10,4 +10,4 @@ Each week will proceed as follows:
 
 # Meeting Notes
 
-- [[Week 8]]
+- [[Week 8|Week 8 Meeting]]
