@@ -18,9 +18,9 @@ These are our group members.
 
 The work is split roughly as follows:
 
-- Shane Booth: The model of the game, agents and optimisation of the code
-- Mathew Campbell: The interface with the game engine, code to manage the flow of the game (GameDriver) and organisational tasks
-- Matthew Todd: Testing
+- **Shane Booth** : The model of the game, agents and optimisation of the code
+- **Mathew Campbell** : The interface with the game engine, code to manage the flow of the game (GameDriver) and organisational tasks
+- **Matthew Todd** : Testing
 
 [issues-ascending]: https://github.com/DarkholmeTenk/Optimistic/issues?q=is%3Aissue+sort%3Acreated-asc
 [issues-with-comments]: https://github.com/DarkholmeTenk/Optimistic/issues?utf8=%E2%9C%93&q=is%3Aissue+sort%3Acreated-asc+comments%3A%3E0
